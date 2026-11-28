@@ -32,7 +32,7 @@
                 "Sexual Content"
             ],
             "storeLink": "https://store.steampowered.com/app/1174180",
-            "playtime2weeks": 37,
+            "playtime2weeks": 0,
             "playtimeForever": 13074,
             "lastPlayed": 1794669114,
             "achievements": {
@@ -6277,8 +6277,8 @@
                 "Stealth",
                 "Combat",
                 "Ninja",
-                "Third Person",
                 "Souls-like",
+                "Third Person",
                 "Samurai",
                 "Action-Adventure",
                 "Historical",
@@ -11884,8 +11884,8 @@
                 "Open World",
                 "Casual",
                 "Singleplayer",
-                "2D",
                 "Dating Sim",
+                "2D",
                 "Cute",
                 "Great Soundtrack",
                 "Fishing"
