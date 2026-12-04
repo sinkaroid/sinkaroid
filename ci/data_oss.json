@@ -1,5 +1,5 @@
 {
-    "last_sync": "2026-12-03, 13:12:47",
+    "last_sync": "2026-12-04, 19:39:35",
     "data": [
         {
             "name": "sinkaroid",
@@ -18,11 +18,11 @@
             "bahasa": "https://skillicons.dev/icons?i=vuejs",
             "visit": "https://sinkaroid.org",
             "description": "sinkaroid.org @vuejs",
-            "commit": "009a331316b76ddd00d6425e75795d3688db5299",
-            "link_commit": "https://github.com/sinkaroid/sinkaroid/commit/009a331316b76ddd00d6425e75795d3688db5299",
+            "commit": "21ddf4014f0e77eacfd024848d805012c89f7aa4",
+            "link_commit": "https://github.com/sinkaroid/sinkaroid/commit/21ddf4014f0e77eacfd024848d805012c89f7aa4",
             "release": "v6.0.11-alpha",
             "stargazers_count": 6,
-            "last_commit_date": 1796200877
+            "last_commit_date": 1796304188
         },
         {
             "name": "jandapress",
@@ -80,7 +80,7 @@
             "commit": "1ac6173e0475d81a6e2ae17cea6d1f7f40b6cd34",
             "link_commit": "https://github.com/sinkaroid/lustpress/commit/1ac6173e0475d81a6e2ae17cea6d1f7f40b6cd34",
             "release": "v9.1.10",
-            "stargazers_count": 134,
+            "stargazers_count": 135,
             "last_commit_date": 1793815624
         },
         {
@@ -1239,5 +1239,5 @@
             "last_commit_date": 1546673354
         }
     ],
-    "sha_commit": "009a331316b76ddd00d6425e75795d3688db5299"
+    "sha_commit": "21ddf4014f0e77eacfd024848d805012c89f7aa4"
 }

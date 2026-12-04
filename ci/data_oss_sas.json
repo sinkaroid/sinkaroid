@@ -1,5 +1,5 @@
 {
-    "last_sync": "2026-12-03, 13:21:57",
+    "last_sync": "2026-12-04, 19:42:43",
     "data": [
         {
             "name": "scathach-next",
@@ -537,5 +537,5 @@
             "last_commit_date": 1563258162
         }
     ],
-    "sha_commit": "009a331316b76ddd00d6425e75795d3688db5299"
+    "sha_commit": "21ddf4014f0e77eacfd024848d805012c89f7aa4"
 }
