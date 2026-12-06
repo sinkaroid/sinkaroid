@@ -1,57 +1,29 @@
 {
-    "last_sync": "2026-12-05, 19:10:00",
+    "last_sync": "2026-12-06, 19:07:51",
     "data": [
         {
-            "name": "jandapress",
+            "name": "matoi",
             "pictures": [
                 {
-                    "img": "/assets/oss/jandapress_master.webp"
+                    "img": "/assets/oss/matoi_master.webp"
                 }
             ],
             "technologies": [
                 "Rust",
                 "Dockerfile",
-                "3hentai",
-                "asmhentai",
-                "hentai2read",
-                "hentaifox",
-                "nhentai",
-                "pururin",
-                "simply-hentai"
+                "booru",
+                "imageboard"
             ],
             "category": "Rust",
-            "github": "https://github.com/sinkaroid/jandapress",
+            "github": "https://github.com/sinkaroid/matoi",
             "bahasa": "https://skillicons.dev/icons?i=rust",
-            "visit": "https://sinkaroid.github.io/jandapress",
-            "description": "Unified REST + GraphQL API for nhentai and other doujinshi",
-            "commit": "1de40c30148414b74949d2d8db0b396bdea2edf6",
-            "link_commit": "https://github.com/sinkaroid/jandapress/commit/1de40c30148414b74949d2d8db0b396bdea2edf6",
-            "release": "v10.7.1",
-            "stargazers_count": 77,
-            "last_commit_date": 1796491423
-        },
-        {
-            "name": "sinkaroid",
-            "pictures": [
-                {
-                    "img": "/assets/oss/sinkaroid_master.webp"
-                }
-            ],
-            "technologies": [
-                "Vue",
-                "TypeScript",
-                "Dockerfile"
-            ],
-            "category": "Vue",
-            "github": "https://github.com/sinkaroid/sinkaroid",
-            "bahasa": "https://skillicons.dev/icons?i=vuejs",
-            "visit": "https://sinkaroid.org",
-            "description": "sinkaroid.org @vuejs",
-            "commit": "5abf765dbb6cdf96e6f4e223792b4e6ebf010e24",
-            "link_commit": "https://github.com/sinkaroid/sinkaroid/commit/5abf765dbb6cdf96e6f4e223792b4e6ebf010e24",
-            "release": "v6.0.11-alpha",
-            "stargazers_count": 6,
-            "last_commit_date": 1796413433
+            "visit": "https://sinkaroid.github.io/matoi",
+            "description": "Unified REST + GraphQL gateway for booru imageboards",
+            "commit": "ca6c1eebe7b08305fc38bc954637201441c4ef81",
+            "link_commit": "https://github.com/sinkaroid/matoi/commit/ca6c1eebe7b08305fc38bc954637201441c4ef81",
+            "release": "v15.8.4-alpha",
+            "stargazers_count": 8,
+            "last_commit_date": 1796581819
         },
         {
             "name": "lustpress",
@@ -77,11 +49,64 @@
             "bahasa": "https://skillicons.dev/icons?i=rust",
             "visit": "https://sinkaroid.github.io/lustpress",
             "description": "Unified REST + GraphQL API for PornHub and other R18 platform",
-            "commit": "1ac6173e0475d81a6e2ae17cea6d1f7f40b6cd34",
-            "link_commit": "https://github.com/sinkaroid/lustpress/commit/1ac6173e0475d81a6e2ae17cea6d1f7f40b6cd34",
-            "release": "v9.1.10",
+            "commit": "6d033664e51d3f6eff6d593e5c12bdee79447209",
+            "link_commit": "https://github.com/sinkaroid/lustpress/commit/6d033664e51d3f6eff6d593e5c12bdee79447209",
+            "release": "v9.1.11",
             "stargazers_count": 135,
-            "last_commit_date": 1793815624
+            "last_commit_date": 1796504588
+        },
+        {
+            "name": "sinkaroid",
+            "pictures": [
+                {
+                    "img": "/assets/oss/sinkaroid_master.webp"
+                }
+            ],
+            "technologies": [
+                "Vue",
+                "TypeScript",
+                "Dockerfile"
+            ],
+            "category": "Vue",
+            "github": "https://github.com/sinkaroid/sinkaroid",
+            "bahasa": "https://skillicons.dev/icons?i=vuejs",
+            "visit": "https://sinkaroid.org",
+            "description": "sinkaroid.org @vuejs",
+            "commit": "45c203cbc21634df146116e660b2674b1d4b5d70",
+            "link_commit": "https://github.com/sinkaroid/sinkaroid/commit/45c203cbc21634df146116e660b2674b1d4b5d70",
+            "release": "v6.0.11-alpha",
+            "stargazers_count": 6,
+            "last_commit_date": 1796498026
+        },
+        {
+            "name": "jandapress",
+            "pictures": [
+                {
+                    "img": "/assets/oss/jandapress_master.webp"
+                }
+            ],
+            "technologies": [
+                "Rust",
+                "Dockerfile",
+                "3hentai",
+                "asmhentai",
+                "hentai2read",
+                "hentaifox",
+                "hitomi",
+                "nhentai",
+                "pururin",
+                "simply-hentai"
+            ],
+            "category": "Rust",
+            "github": "https://github.com/sinkaroid/jandapress",
+            "bahasa": "https://skillicons.dev/icons?i=rust",
+            "visit": "https://sinkaroid.github.io/jandapress",
+            "description": "Unified REST + GraphQL API for nhentai and other doujinshi",
+            "commit": "1de40c30148414b74949d2d8db0b396bdea2edf6",
+            "link_commit": "https://github.com/sinkaroid/jandapress/commit/1de40c30148414b74949d2d8db0b396bdea2edf6",
+            "release": "v10.7.1",
+            "stargazers_count": 77,
+            "last_commit_date": 1796491423
         },
         {
             "name": "shiftypad-extension",
@@ -251,29 +276,6 @@
             "release": "v1.1.8-alpha",
             "stargazers_count": 3,
             "last_commit_date": 1785230269
-        },
-        {
-            "name": "matoi",
-            "pictures": [
-                {
-                    "img": "/assets/oss/matoi_master.webp"
-                }
-            ],
-            "technologies": [
-                "Go",
-                "Dockerfile",
-                "booru"
-            ],
-            "category": "Go",
-            "github": "https://github.com/sinkaroid/matoi",
-            "bahasa": "https://skillicons.dev/icons?i=go",
-            "visit": "https://sinkaroid.github.io/matoi",
-            "description": "Unified REST + GraphQL gateway for booru imageboards",
-            "commit": "f98b093c473c7b7f1ddbc925120b71eb77d6405a",
-            "link_commit": "https://github.com/sinkaroid/matoi/commit/f98b093c473c7b7f1ddbc925120b71eb77d6405a",
-            "release": "v15.7.0-alpha",
-            "stargazers_count": 8,
-            "last_commit_date": 1784659713
         },
         {
             "name": "booru",
@@ -901,31 +903,6 @@
             "last_commit_date": 1580431546
         },
         {
-            "name": "illustrator-tracker",
-            "pictures": [
-                {
-                    "img": "/assets/oss/illustrator-tracker_master.webp"
-                }
-            ],
-            "technologies": [
-                "Python",
-                "artist-tracker",
-                "doujinshi",
-                "http-response",
-                "nsfw"
-            ],
-            "category": "Python",
-            "github": "https://github.com/sinkaroid/illustrator-tracker",
-            "bahasa": "https://skillicons.dev/icons?i=python",
-            "visit": "https://github.com/sinkaroid/illustrator-tracker",
-            "description": "A quick and simple things to find out and track your favorite doujinshi Artist to get more artworks ins't bad enough",
-            "commit": "031868fedd54c7709ec262007dfe5791090ca612",
-            "link_commit": "https://github.com/sinkaroid/illustrator-tracker/commit/031868fedd54c7709ec262007dfe5791090ca612",
-            "release": "pre-release",
-            "stargazers_count": 16,
-            "last_commit_date": 1573527232
-        },
-        {
             "name": "simpleocr",
             "pictures": [
                 {
@@ -1239,5 +1216,5 @@
             "last_commit_date": 1546673354
         }
     ],
-    "sha_commit": "5abf765dbb6cdf96e6f4e223792b4e6ebf010e24"
+    "sha_commit": "45c203cbc21634df146116e660b2674b1d4b5d70"
 }
