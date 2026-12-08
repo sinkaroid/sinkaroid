@@ -1,6 +1,53 @@
 {
-    "last_sync": "2026-12-08, 00:25:03",
+    "last_sync": "2026-12-08, 22:16:09",
     "data": [
+        {
+            "name": "matoi",
+            "pictures": [
+                {
+                    "img": "/assets/oss/matoi_master.webp"
+                }
+            ],
+            "technologies": [
+                "Rust",
+                "Dockerfile",
+                "booru",
+                "imageboard"
+            ],
+            "category": "Rust",
+            "github": "https://github.com/sinkaroid/matoi",
+            "bahasa": "https://skillicons.dev/icons?i=rust",
+            "visit": "https://sinkaroid.github.io/matoi",
+            "description": "Unified REST + GraphQL gateway for booru imageboards",
+            "commit": "1c3d5fc0584cc6e3c474ac484a85625ed8f16ad4",
+            "link_commit": "https://github.com/sinkaroid/matoi/commit/1c3d5fc0584cc6e3c474ac484a85625ed8f16ad4",
+            "release": "v15.8.7-alpha",
+            "stargazers_count": 8,
+            "last_commit_date": 1796691737
+        },
+        {
+            "name": "sinkaroid",
+            "pictures": [
+                {
+                    "img": "/assets/oss/sinkaroid_master.webp"
+                }
+            ],
+            "technologies": [
+                "Vue",
+                "TypeScript",
+                "Dockerfile"
+            ],
+            "category": "Vue",
+            "github": "https://github.com/sinkaroid/sinkaroid",
+            "bahasa": "https://skillicons.dev/icons?i=vuejs",
+            "visit": "https://sinkaroid.org",
+            "description": "sinkaroid.org @vuejs",
+            "commit": "881a44f92aa8129acbb7ac86b818049377405990",
+            "link_commit": "https://github.com/sinkaroid/sinkaroid/commit/881a44f92aa8129acbb7ac86b818049377405990",
+            "release": "v6.0.11-alpha",
+            "stargazers_count": 6,
+            "last_commit_date": 1796689819
+        },
         {
             "name": "jandapress",
             "pictures": [
@@ -58,55 +105,8 @@
             "commit": "a2f7b5df3ca3b700de8e7a60f8eb0b34d7363e44",
             "link_commit": "https://github.com/sinkaroid/lustpress/commit/a2f7b5df3ca3b700de8e7a60f8eb0b34d7363e44",
             "release": "v9.1.16",
-            "stargazers_count": 135,
+            "stargazers_count": 136,
             "last_commit_date": 1796682529
-        },
-        {
-            "name": "matoi",
-            "pictures": [
-                {
-                    "img": "/assets/oss/matoi_master.webp"
-                }
-            ],
-            "technologies": [
-                "Rust",
-                "Dockerfile",
-                "booru",
-                "imageboard"
-            ],
-            "category": "Rust",
-            "github": "https://github.com/sinkaroid/matoi",
-            "bahasa": "https://skillicons.dev/icons?i=rust",
-            "visit": "https://sinkaroid.github.io/matoi",
-            "description": "Unified REST + GraphQL gateway for booru imageboards",
-            "commit": "b60fea9c4fa7bb2a2e060dd611393acac2b47ad4",
-            "link_commit": "https://github.com/sinkaroid/matoi/commit/b60fea9c4fa7bb2a2e060dd611393acac2b47ad4",
-            "release": "v15.8.6-alpha",
-            "stargazers_count": 8,
-            "last_commit_date": 1796595062
-        },
-        {
-            "name": "sinkaroid",
-            "pictures": [
-                {
-                    "img": "/assets/oss/sinkaroid_master.webp"
-                }
-            ],
-            "technologies": [
-                "Vue",
-                "TypeScript",
-                "Dockerfile"
-            ],
-            "category": "Vue",
-            "github": "https://github.com/sinkaroid/sinkaroid",
-            "bahasa": "https://skillicons.dev/icons?i=vuejs",
-            "visit": "https://sinkaroid.org",
-            "description": "sinkaroid.org @vuejs",
-            "commit": "1bc097feb69cbe94a14f7228089c7a2babd1943f",
-            "link_commit": "https://github.com/sinkaroid/sinkaroid/commit/1bc097feb69cbe94a14f7228089c7a2babd1943f",
-            "release": "v6.0.11-alpha",
-            "stargazers_count": 6,
-            "last_commit_date": 1796584450
         },
         {
             "name": "shiftypad-extension",
@@ -1241,5 +1241,5 @@
             "last_commit_date": 1546673354
         }
     ],
-    "sha_commit": "1bc097feb69cbe94a14f7228089c7a2babd1943f"
+    "sha_commit": "881a44f92aa8129acbb7ac86b818049377405990"
 }
