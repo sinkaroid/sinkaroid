@@ -1,6 +1,29 @@
 {
-    "last_sync": "2026-12-08, 22:16:09",
+    "last_sync": "2026-12-10, 01:22:40",
     "data": [
+        {
+            "name": "sinkaroid",
+            "pictures": [
+                {
+                    "img": "/assets/oss/sinkaroid_master.webp"
+                }
+            ],
+            "technologies": [
+                "Vue",
+                "TypeScript",
+                "Dockerfile"
+            ],
+            "category": "Vue",
+            "github": "https://github.com/sinkaroid/sinkaroid",
+            "bahasa": "https://skillicons.dev/icons?i=vuejs",
+            "visit": "https://sinkaroid.org",
+            "description": "sinkaroid.org @vuejs",
+            "commit": "aec081c61ef0c9a09b9f74b1ca7a6cb74ad8557b",
+            "link_commit": "https://github.com/sinkaroid/sinkaroid/commit/aec081c61ef0c9a09b9f74b1ca7a6cb74ad8557b",
+            "release": "v6.0.11-alpha",
+            "stargazers_count": 6,
+            "last_commit_date": 1796768401
+        },
         {
             "name": "matoi",
             "pictures": [
@@ -24,29 +47,6 @@
             "release": "v15.8.7-alpha",
             "stargazers_count": 8,
             "last_commit_date": 1796691737
-        },
-        {
-            "name": "sinkaroid",
-            "pictures": [
-                {
-                    "img": "/assets/oss/sinkaroid_master.webp"
-                }
-            ],
-            "technologies": [
-                "Vue",
-                "TypeScript",
-                "Dockerfile"
-            ],
-            "category": "Vue",
-            "github": "https://github.com/sinkaroid/sinkaroid",
-            "bahasa": "https://skillicons.dev/icons?i=vuejs",
-            "visit": "https://sinkaroid.org",
-            "description": "sinkaroid.org @vuejs",
-            "commit": "881a44f92aa8129acbb7ac86b818049377405990",
-            "link_commit": "https://github.com/sinkaroid/sinkaroid/commit/881a44f92aa8129acbb7ac86b818049377405990",
-            "release": "v6.0.11-alpha",
-            "stargazers_count": 6,
-            "last_commit_date": 1796689819
         },
         {
             "name": "jandapress",
@@ -1241,5 +1241,5 @@
             "last_commit_date": 1546673354
         }
     ],
-    "sha_commit": "881a44f92aa8129acbb7ac86b818049377405990"
+    "sha_commit": "aec081c61ef0c9a09b9f74b1ca7a6cb74ad8557b"
 }
