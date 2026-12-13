@@ -1,5 +1,5 @@
 {
-    "last_sync": "2026-12-12, 04:00:49",
+    "last_sync": "2026-12-13, 02:39:12",
     "data": [
         {
             "name": "sinkaroid",
@@ -18,11 +18,11 @@
             "bahasa": "https://skillicons.dev/icons?i=vuejs",
             "visit": "https://sinkaroid.org",
             "description": "sinkaroid.org @vuejs",
-            "commit": "023e1de1c4f6299f1c931838664e59d237377a9f",
-            "link_commit": "https://github.com/sinkaroid/sinkaroid/commit/023e1de1c4f6299f1c931838664e59d237377a9f",
+            "commit": "4d95f45b604f471eb2895c61d09260162ddb9282",
+            "link_commit": "https://github.com/sinkaroid/sinkaroid/commit/4d95f45b604f471eb2895c61d09260162ddb9282",
             "release": "v6.0.11-alpha",
             "stargazers_count": 6,
-            "last_commit_date": 1796962823
+            "last_commit_date": 1797048275
         },
         {
             "name": "matoi",
@@ -1241,5 +1241,5 @@
             "last_commit_date": 1546673354
         }
     ],
-    "sha_commit": "023e1de1c4f6299f1c931838664e59d237377a9f"
+    "sha_commit": "4d95f45b604f471eb2895c61d09260162ddb9282"
 }
