@@ -1,5 +1,5 @@
 {
-    "last_sync": "2026-12-13, 02:39:12",
+    "last_sync": "2026-12-14, 02:23:28",
     "data": [
         {
             "name": "sinkaroid",
@@ -18,11 +18,11 @@
             "bahasa": "https://skillicons.dev/icons?i=vuejs",
             "visit": "https://sinkaroid.org",
             "description": "sinkaroid.org @vuejs",
-            "commit": "4d95f45b604f471eb2895c61d09260162ddb9282",
-            "link_commit": "https://github.com/sinkaroid/sinkaroid/commit/4d95f45b604f471eb2895c61d09260162ddb9282",
+            "commit": "23088e48584be324d4c56c3f2dfde1951a065db0",
+            "link_commit": "https://github.com/sinkaroid/sinkaroid/commit/23088e48584be324d4c56c3f2dfde1951a065db0",
             "release": "v6.0.11-alpha",
             "stargazers_count": 6,
-            "last_commit_date": 1797048275
+            "last_commit_date": 1797129779
         },
         {
             "name": "matoi",
@@ -822,7 +822,7 @@
             "commit": "bfa206b7b62f00ec9e3c877c96fcd35938bbd8b9",
             "link_commit": "https://github.com/sinkaroid/scathach-api.py/commit/bfa206b7b62f00ec9e3c877c96fcd35938bbd8b9",
             "release": "pre-release",
-            "stargazers_count": 19,
+            "stargazers_count": 18,
             "last_commit_date": 1609013333
         },
         {
@@ -1241,5 +1241,5 @@
             "last_commit_date": 1546673354
         }
     ],
-    "sha_commit": "4d95f45b604f471eb2895c61d09260162ddb9282"
+    "sha_commit": "23088e48584be324d4c56c3f2dfde1951a065db0"
 }
