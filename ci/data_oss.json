@@ -1,5 +1,5 @@
 {
-    "last_sync": "2026-12-17, 17:09:16",
+    "last_sync": "2026-12-18, 16:40:08",
     "data": [
         {
             "name": "sinkaroid",
@@ -18,11 +18,11 @@
             "bahasa": "https://skillicons.dev/icons?i=vuejs",
             "visit": "https://sinkaroid.org",
             "description": "sinkaroid.org @vuejs",
-            "commit": "8c735f1c6670167bfcf75fee8ea8f590370790aa",
-            "link_commit": "https://github.com/sinkaroid/sinkaroid/commit/8c735f1c6670167bfcf75fee8ea8f590370790aa",
+            "commit": "234b997bf086cae29a89cb14f500a59338c701ba",
+            "link_commit": "https://github.com/sinkaroid/sinkaroid/commit/234b997bf086cae29a89cb14f500a59338c701ba",
             "release": "v6.0.11-alpha",
             "stargazers_count": 6,
-            "last_commit_date": 1797452222
+            "last_commit_date": 1797527649
         },
         {
             "name": "matoi",
@@ -177,7 +177,7 @@
             "commit": "87805a412c18edc2d8dc92320b8c946b59dccab4",
             "link_commit": "https://github.com/sinkaroid/hensuki/commit/87805a412c18edc2d8dc92320b8c946b59dccab4",
             "release": "2.0",
-            "stargazers_count": 86,
+            "stargazers_count": 85,
             "last_commit_date": 1788163915
         },
         {
@@ -299,7 +299,7 @@
             "commit": "60a74bdabe45a776d61c2123cfb03a87e71c0c1b",
             "link_commit": "https://github.com/sinkaroid/booru/commit/60a74bdabe45a776d61c2123cfb03a87e71c0c1b",
             "release": "1.0.21-alpha",
-            "stargazers_count": 34,
+            "stargazers_count": 33,
             "last_commit_date": 1750632804
         },
         {
@@ -347,7 +347,7 @@
             "commit": "2379b0a98668c036fa751aef05a3da014ce22166",
             "link_commit": "https://github.com/sinkaroid/janda/commit/2379b0a98668c036fa751aef05a3da014ce22166",
             "release": "4.1.0-alpha",
-            "stargazers_count": 15,
+            "stargazers_count": 14,
             "last_commit_date": 1749675191
         },
         {
@@ -557,7 +557,7 @@
             "commit": "11918d3719913bdcd534d2f5414525d3304a67cc",
             "link_commit": "https://github.com/sinkaroid/scathach-api/commit/11918d3719913bdcd534d2f5414525d3304a67cc",
             "release": "1.0.16-dev",
-            "stargazers_count": 23,
+            "stargazers_count": 22,
             "last_commit_date": 1665257755
         },
         {
@@ -603,7 +603,7 @@
             "commit": "095f14810f3b9714ff69e73184df88fd5ca645c3",
             "link_commit": "https://github.com/sinkaroid/cabul/commit/095f14810f3b9714ff69e73184df88fd5ca645c3",
             "release": "0.0.22.dev",
-            "stargazers_count": 62,
+            "stargazers_count": 61,
             "last_commit_date": 1656633020
         },
         {
@@ -628,7 +628,7 @@
             "commit": "b9a8c5108a59225e0fa1f524a124b39cde047ac5",
             "link_commit": "https://github.com/sinkaroid/cabul/commit/b9a8c5108a59225e0fa1f524a124b39cde047ac5",
             "release": "0.0.22.dev",
-            "stargazers_count": 62,
+            "stargazers_count": 61,
             "last_commit_date": 1656632848
         },
         {
@@ -651,7 +651,7 @@
             "commit": "1c10be36b365c2d6cca6b46f88dd62740f343ad2",
             "link_commit": "https://github.com/sinkaroid/jalter/commit/1c10be36b365c2d6cca6b46f88dd62740f343ad2",
             "release": "3.0.4-dev",
-            "stargazers_count": 3,
+            "stargazers_count": 2,
             "last_commit_date": 1652913727
         },
         {
@@ -699,7 +699,7 @@
             "commit": "069b3fa260aa6df5d79ae4b726b39f49906bbff3",
             "link_commit": "https://github.com/sinkaroid/shielder/commit/069b3fa260aa6df5d79ae4b726b39f49906bbff3",
             "release": "pre-release",
-            "stargazers_count": 14,
+            "stargazers_count": 13,
             "last_commit_date": 1647802447
         },
         {
@@ -723,7 +723,7 @@
             "commit": "1f4342f690864498e5dded9e58fe34389cfe48ec",
             "link_commit": "https://github.com/sinkaroid/pururin/commit/1f4342f690864498e5dded9e58fe34389cfe48ec",
             "release": "0.0.8.final",
-            "stargazers_count": 6,
+            "stargazers_count": 5,
             "last_commit_date": 1647282666
         },
         {
@@ -773,7 +773,7 @@
             "commit": "60f746a115be7691411c4c0a7adbe905df297772",
             "link_commit": "https://github.com/sinkaroid/strygwyr/commit/60f746a115be7691411c4c0a7adbe905df297772",
             "release": "pre-release",
-            "stargazers_count": 8,
+            "stargazers_count": 7,
             "last_commit_date": 1617230448
         },
         {
@@ -797,7 +797,7 @@
             "commit": "66f3f4db82e8e41300a4583adb278f8e24abfd47",
             "link_commit": "https://github.com/sinkaroid/behoifer/commit/66f3f4db82e8e41300a4583adb278f8e24abfd47",
             "release": "pre-release",
-            "stargazers_count": 2,
+            "stargazers_count": 1,
             "last_commit_date": 1616022537
         },
         {
@@ -822,7 +822,7 @@
             "commit": "bfa206b7b62f00ec9e3c877c96fcd35938bbd8b9",
             "link_commit": "https://github.com/sinkaroid/scathach-api.py/commit/bfa206b7b62f00ec9e3c877c96fcd35938bbd8b9",
             "release": "pre-release",
-            "stargazers_count": 18,
+            "stargazers_count": 17,
             "last_commit_date": 1609013333
         },
         {
@@ -924,7 +924,7 @@
             "commit": "031868fedd54c7709ec262007dfe5791090ca612",
             "link_commit": "https://github.com/sinkaroid/illustrator-tracker/commit/031868fedd54c7709ec262007dfe5791090ca612",
             "release": "pre-release",
-            "stargazers_count": 16,
+            "stargazers_count": 15,
             "last_commit_date": 1573527232
         },
         {
@@ -1017,7 +1017,7 @@
             "commit": "52e7e20ceb401fbdae3d874a51d4eea2e5ac5d4f",
             "link_commit": "https://github.com/sinkaroid/Nhentai-Stealer/commit/52e7e20ceb401fbdae3d874a51d4eea2e5ac5d4f",
             "release": "pre-release",
-            "stargazers_count": 46,
+            "stargazers_count": 45,
             "last_commit_date": 1561211068
         },
         {
@@ -1085,7 +1085,7 @@
             "commit": "59d8756e157f5e635c8f53b5f7673a6645b3129b",
             "link_commit": "https://github.com/sinkaroid/Blackjasmine/commit/59d8756e157f5e635c8f53b5f7673a6645b3129b",
             "release": "pre-release",
-            "stargazers_count": 5,
+            "stargazers_count": 4,
             "last_commit_date": 1550127436
         },
         {
@@ -1128,7 +1128,7 @@
             "commit": "0133be6013c72c5996f93132f9d93852ff50e7a2",
             "link_commit": "https://github.com/sinkaroid/HiddenFlower/commit/0133be6013c72c5996f93132f9d93852ff50e7a2",
             "release": "pre-release",
-            "stargazers_count": 2,
+            "stargazers_count": 1,
             "last_commit_date": 1550024505
         },
         {
@@ -1172,7 +1172,7 @@
             "commit": "8bcdcc1073216b53a893e3d4e941e0715f42e9b4",
             "link_commit": "https://github.com/sinkaroid/Stupidc0de-Shell-2016/commit/8bcdcc1073216b53a893e3d4e941e0715f42e9b4",
             "release": "pre-release",
-            "stargazers_count": 4,
+            "stargazers_count": 3,
             "last_commit_date": 1548261061
         },
         {
@@ -1195,7 +1195,7 @@
             "commit": "4a07af9578d679413e72ca2c88bee8e95385fa84",
             "link_commit": "https://github.com/sinkaroid/Shell-Checker/commit/4a07af9578d679413e72ca2c88bee8e95385fa84",
             "release": "pre-release",
-            "stargazers_count": 5,
+            "stargazers_count": 4,
             "last_commit_date": 1548260812
         },
         {
@@ -1241,5 +1241,5 @@
             "last_commit_date": 1546673354
         }
     ],
-    "sha_commit": "8c735f1c6670167bfcf75fee8ea8f590370790aa"
+    "sha_commit": "234b997bf086cae29a89cb14f500a59338c701ba"
 }
