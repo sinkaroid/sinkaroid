@@ -1,6 +1,308 @@
 {
     "data": [
         {
+            "appID": 2622380,
+            "name": "ELDEN RING NIGHTREIGN",
+            "icon": "c59f3732d379c9667450b174353d69d5bcea95a5",
+            "logo": "",
+            "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622380/8ebc4260af27bc55ba8b88982fd7eb7f970d43c9/capsule_231x87.jpg?t=1791488960",
+            "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622380/header.jpg?t=1791488960",
+            "description": "ELDEN RING NIGHTREIGN is a standalone adventure within the ELDEN RING universe, crafted to offer players a new gaming experience by reimagining the game’s core design. RISE TOGETHER. Join forces with other players to take on the creeping night and the dangers within featuring 3-player co-op. Three Nightfarers will have two full days to explore the land of Limveld as they hunt one of the terrifying Nightlords. Find new companions or invite friends to join in an ever-changing 3-player co-op experience. BECOME A HERO. Take command of eight uniquely skilled heroes, each possessing their own abilities and distinct flair. Each Nightfarer has three unique capacities: a passive ability, a character skill, and an ultimate art. These tools of survival and combat reflect each hero’s history and background. While individually formidable, their skills create powerful synergies when they unite as a team. TAKE ON THE NIGHT. Your hunt takes place in Limveld, a transitory land, buffeted by the raging might of the Nightlords. These enormous beings lurk beyond the reach of most mortals and only reveal themselves when their commanders are defeated after two consecutive nights.Overcome a relentless environmental threat that sweeps through a land that changes between each game session and defeat the magnificent boss of that night. Each Nightlord must be faced and defeated before the reign of night can be ended!",
+            "shortDescription": "ELDEN RING NIGHTREIGN is a standalone adventure within the ELDEN RING universe, crafted to offer players a new gaming experience by reimagining the game’s core design.",
+            "tags": [
+                "Souls-like",
+                "Online Co-Op",
+                "Multiplayer",
+                "Roguelike",
+                "Co-op",
+                "Singleplayer",
+                "PvE",
+                "Action",
+                "Third Person",
+                "Roguelite",
+                "Action RPG",
+                "Open World",
+                "RPG",
+                "Dark",
+                "Violent",
+                "3D",
+                "Survival",
+                "Lore-Rich",
+                "Story Rich",
+                "Dating Sim"
+            ],
+            "storeLink": "https://store.steampowered.com/app/2622380",
+            "playtime2weeks": 299,
+            "playtimeForever": 299,
+            "lastPlayed": 1797693767,
+            "achievements": {
+                "total": 37,
+                "unlocked": 1,
+                "percent": 3,
+                "list": [
+                    {
+                        "name": "The Shrouded Roundtable Hold",
+                        "description": "Reached the Shrouded Roundtable Hold",
+                        "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/768da8bec8e6cf31d5fb0ac90523b10e22056b82.jpg",
+                        "icongray": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/ee2794355abd2d378f0a2acc16f0aebf7bf9dc7a.jpg",
+                        "achieved": true
+                    },
+                    {
+                        "name": "Nightreign",
+                        "description": "Earned all achievements",
+                        "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/17f60812241f852530650bc209d8462f992f97ae.jpg",
+                        "icongray": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/ee2794355abd2d378f0a2acc16f0aebf7bf9dc7a.jpg",
+                        "achieved": false
+                    },
+                    {
+                        "name": "The Nightlords",
+                        "description": "",
+                        "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/3fa377facbb904ca9acefb39394b795f90bc0f9f.jpg",
+                        "icongray": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/ee2794355abd2d378f0a2acc16f0aebf7bf9dc7a.jpg",
+                        "achieved": false
+                    },
+                    {
+                        "name": "Night Begins",
+                        "description": "",
+                        "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/562bc40bff2bc10f64494e3ef26bddfb721e1086.jpg",
+                        "icongray": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/ee2794355abd2d378f0a2acc16f0aebf7bf9dc7a.jpg",
+                        "achieved": false
+                    },
+                    {
+                        "name": "The Duchess Joins the Fray",
+                        "description": "",
+                        "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/0d1976cd49fd7a219561221e593e87d5ac565825.jpg",
+                        "icongray": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/ee2794355abd2d378f0a2acc16f0aebf7bf9dc7a.jpg",
+                        "achieved": false
+                    },
+                    {
+                        "name": "The Revenant Joins the Fray",
+                        "description": "",
+                        "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/33b251627a3e20b0b793147bdb1b0ad37760ba5b.jpg",
+                        "icongray": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/ee2794355abd2d378f0a2acc16f0aebf7bf9dc7a.jpg",
+                        "achieved": false
+                    },
+                    {
+                        "name": "Dawn",
+                        "description": "",
+                        "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/0635a6533b5b800be0446068f8001743db3fc8d0.jpg",
+                        "icongray": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/ee2794355abd2d378f0a2acc16f0aebf7bf9dc7a.jpg",
+                        "achieved": false
+                    },
+                    {
+                        "name": "Tricephalos",
+                        "description": "",
+                        "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/0ff49c49ba63f7f8c74e504a9260a8e3af5d2d1b.jpg",
+                        "icongray": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/ee2794355abd2d378f0a2acc16f0aebf7bf9dc7a.jpg",
+                        "achieved": false
+                    },
+                    {
+                        "name": "Gaping Jaw",
+                        "description": "",
+                        "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/fbbf92201a5dc9c054e4ca415b0770fde2429ff4.jpg",
+                        "icongray": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/ee2794355abd2d378f0a2acc16f0aebf7bf9dc7a.jpg",
+                        "achieved": false
+                    },
+                    {
+                        "name": "Sentient Pest",
+                        "description": "",
+                        "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/ae10691bca16f49df8d022c8adc0160c53c302f1.jpg",
+                        "icongray": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/ee2794355abd2d378f0a2acc16f0aebf7bf9dc7a.jpg",
+                        "achieved": false
+                    },
+                    {
+                        "name": "Augur",
+                        "description": "",
+                        "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/4ee063a36f9988270a5f006515efc0b8cbdc324e.jpg",
+                        "icongray": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/ee2794355abd2d378f0a2acc16f0aebf7bf9dc7a.jpg",
+                        "achieved": false
+                    },
+                    {
+                        "name": "Equilibrious Beast",
+                        "description": "",
+                        "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/ad68307c6f3d5d306a4455dde226006133bce761.jpg",
+                        "icongray": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/ee2794355abd2d378f0a2acc16f0aebf7bf9dc7a.jpg",
+                        "achieved": false
+                    },
+                    {
+                        "name": "Darkdrift Knight",
+                        "description": "",
+                        "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/8cfc1d80038c25ae6e78394f8eee98bc6a451e59.jpg",
+                        "icongray": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/ee2794355abd2d378f0a2acc16f0aebf7bf9dc7a.jpg",
+                        "achieved": false
+                    },
+                    {
+                        "name": "Fissure in the Fog",
+                        "description": "",
+                        "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/67d8f0f5a92cc0912eb739e2c362a920b9fa5ddc.jpg",
+                        "icongray": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/ee2794355abd2d378f0a2acc16f0aebf7bf9dc7a.jpg",
+                        "achieved": false
+                    },
+                    {
+                        "name": "Night Aspect",
+                        "description": "",
+                        "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/b4b50d2657466400047a14854b5d1dc09ca86c96.jpg",
+                        "icongray": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/ee2794355abd2d378f0a2acc16f0aebf7bf9dc7a.jpg",
+                        "achieved": false
+                    },
+                    {
+                        "name": "Nightlord Conqueror",
+                        "description": "Defeated all Nightlords",
+                        "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/f6395ed76494067191ec3dd6a8d014221761cf7e.jpg",
+                        "icongray": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/ee2794355abd2d378f0a2acc16f0aebf7bf9dc7a.jpg",
+                        "achieved": false
+                    },
+                    {
+                        "name": "Relic",
+                        "description": "Invoked the power of a relic for the first time",
+                        "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/1b51d5bb0a2cd761989706876562100fba580c7c.jpg",
+                        "icongray": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/ee2794355abd2d378f0a2acc16f0aebf7bf9dc7a.jpg",
+                        "achieved": false
+                    },
+                    {
+                        "name": "Dresser",
+                        "description": "Changed garb via dresser for the first time",
+                        "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/b65f8c294b206cffcc21367176585cf92187520b.jpg",
+                        "icongray": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/ee2794355abd2d378f0a2acc16f0aebf7bf9dc7a.jpg",
+                        "achieved": false
+                    },
+                    {
+                        "name": "Vessel",
+                        "description": "Acquired a new vessel and conducted a different relic rite for the first time",
+                        "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/622b549cf67e82598b51d9c48a830dfb0c87d7d9.jpg",
+                        "icongray": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/ee2794355abd2d378f0a2acc16f0aebf7bf9dc7a.jpg",
+                        "achieved": false
+                    },
+                    {
+                        "name": "Legendary Armament",
+                        "description": "Acquired a legendary armament for the first time",
+                        "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/27cc578fd05f851963b3722778bca8d67531edbb.jpg",
+                        "icongray": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/ee2794355abd2d378f0a2acc16f0aebf7bf9dc7a.jpg",
+                        "achieved": false
+                    },
+                    {
+                        "name": "Mountaintop",
+                        "description": "",
+                        "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/57f73879fb46f02e56fec91555fecd5b56a6eb2c.jpg",
+                        "icongray": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/ee2794355abd2d378f0a2acc16f0aebf7bf9dc7a.jpg",
+                        "achieved": false
+                    },
+                    {
+                        "name": "The Crater",
+                        "description": "",
+                        "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/5044e247222a025b1c417a23cd532531d41d00fb.jpg",
+                        "icongray": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/ee2794355abd2d378f0a2acc16f0aebf7bf9dc7a.jpg",
+                        "achieved": false
+                    },
+                    {
+                        "name": "Rotted Woods",
+                        "description": "",
+                        "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/f6cc64dd5ca53c5b3188df01696f0dba16a8210a.jpg",
+                        "icongray": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/ee2794355abd2d378f0a2acc16f0aebf7bf9dc7a.jpg",
+                        "achieved": false
+                    },
+                    {
+                        "name": "Noklateo, the Shrouded City",
+                        "description": "",
+                        "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/ef2040e0c5c04ab872e593569f65322bc75d3037.jpg",
+                        "icongray": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/ee2794355abd2d378f0a2acc16f0aebf7bf9dc7a.jpg",
+                        "achieved": false
+                    },
+                    {
+                        "name": "Shifting Earth",
+                        "description": "Found the secrets of all Shifting Earth locations",
+                        "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/1741d7bd9071c07df126a3efdd36b0ac58e4d392.jpg",
+                        "icongray": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/ee2794355abd2d378f0a2acc16f0aebf7bf9dc7a.jpg",
+                        "achieved": false
+                    },
+                    {
+                        "name": "Obtained Vessels",
+                        "description": "Acquired a great many vessels",
+                        "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/e33c0c7855453099399e4fa0c28de6010caf8c30.jpg",
+                        "icongray": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/ee2794355abd2d378f0a2acc16f0aebf7bf9dc7a.jpg",
+                        "achieved": false
+                    },
+                    {
+                        "name": "A Champion's Path",
+                        "description": "",
+                        "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/1c5473ed4547f5de4ea998797a88a194f7b6e135.jpg",
+                        "icongray": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/ee2794355abd2d378f0a2acc16f0aebf7bf9dc7a.jpg",
+                        "achieved": false
+                    },
+                    {
+                        "name": "Mastery",
+                        "description": "",
+                        "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/5218665b749e9c82c432f49ee45e84514cb1f6af.jpg",
+                        "icongray": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/ee2794355abd2d378f0a2acc16f0aebf7bf9dc7a.jpg",
+                        "achieved": false
+                    },
+                    {
+                        "name": "Replenished Sacred Flasks",
+                        "description": "",
+                        "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/bb58f89af1e240306a73067ecbeede27825e3d5a.jpg",
+                        "icongray": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/ee2794355abd2d378f0a2acc16f0aebf7bf9dc7a.jpg",
+                        "achieved": false
+                    },
+                    {
+                        "name": "Untold Power",
+                        "description": "",
+                        "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/be9120b96dfa8eb464edbdcddb6fc0faa2890d92.jpg",
+                        "icongray": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/ee2794355abd2d378f0a2acc16f0aebf7bf9dc7a.jpg",
+                        "achieved": false
+                    },
+                    {
+                        "name": "Old Gaol",
+                        "description": "",
+                        "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/3b5e4eb433f2c3c4a9cc370351abdfa0e1693046.jpg",
+                        "icongray": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/ee2794355abd2d378f0a2acc16f0aebf7bf9dc7a.jpg",
+                        "achieved": false
+                    },
+                    {
+                        "name": "Set and Steadfast",
+                        "description": "",
+                        "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/5d1a180ec5698d9fd56982924c8a5c3ecd69b4eb.jpg",
+                        "icongray": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/ee2794355abd2d378f0a2acc16f0aebf7bf9dc7a.jpg",
+                        "achieved": false
+                    },
+                    {
+                        "name": "Fell Omen",
+                        "description": "",
+                        "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/90b13006bc07fbf6aeacff86a45358eb21b3b6c2.jpg",
+                        "icongray": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/ee2794355abd2d378f0a2acc16f0aebf7bf9dc7a.jpg",
+                        "achieved": false
+                    },
+                    {
+                        "name": "Plague of Locusts",
+                        "description": "",
+                        "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/3f1ff5bffc629c3cc99a686f790a129122633cdb.jpg",
+                        "icongray": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/ee2794355abd2d378f0a2acc16f0aebf7bf9dc7a.jpg",
+                        "achieved": false
+                    },
+                    {
+                        "name": "Typhoon",
+                        "description": "",
+                        "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/2ed75dbb30bc61c39e43bc7b3fa32146cfa486e9.jpg",
+                        "icongray": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/ee2794355abd2d378f0a2acc16f0aebf7bf9dc7a.jpg",
+                        "achieved": false
+                    },
+                    {
+                        "name": "True Arbiter",
+                        "description": "",
+                        "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/36dfc8a4144b038b5020e6b4120895ba39a43f4b.jpg",
+                        "icongray": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/ee2794355abd2d378f0a2acc16f0aebf7bf9dc7a.jpg",
+                        "achieved": false
+                    },
+                    {
+                        "name": "Nightlord Slayer",
+                        "description": "",
+                        "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/9f02d118a9ee8780c4adb5f820fe881506e4a523.jpg",
+                        "icongray": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2622380/ee2794355abd2d378f0a2acc16f0aebf7bf9dc7a.jpg",
+                        "achieved": false
+                    }
+                ]
+            }
+        },
+        {
             "appID": 3950020,
             "name": "Duet Night Abyss",
             "icon": "780f9c68ea62b1f199a1322defed924e6ca077e1",
@@ -32,9 +334,9 @@
                 "Massively Multiplayer"
             ],
             "storeLink": "https://store.steampowered.com/app/3950020",
-            "playtime2weeks": 164,
-            "playtimeForever": 50361,
-            "lastPlayed": 1797550525,
+            "playtime2weeks": 263,
+            "playtimeForever": 50460,
+            "lastPlayed": 1797633856,
             "achievements": {
                 "total": 5,
                 "unlocked": 5,
@@ -11877,8 +12179,8 @@
                 "RPG",
                 "Simulation",
                 "Agriculture",
-                "Crafting",
                 "Sandbox",
+                "Crafting",
                 "Indie",
                 "Building",
                 "Open World",
