@@ -1,5 +1,5 @@
 {
-    "last_sync": "2026-12-20, 16:00:39",
+    "last_sync": "2026-12-21, 20:08:03",
     "data": [
         {
             "name": "sinkaroid",
@@ -18,11 +18,11 @@
             "bahasa": "https://skillicons.dev/icons?i=vuejs",
             "visit": "https://sinkaroid.org",
             "description": "sinkaroid.org @vuejs",
-            "commit": "ebb2ef9378b661cca2967492487809ddc6aa65a6",
-            "link_commit": "https://github.com/sinkaroid/sinkaroid/commit/ebb2ef9378b661cca2967492487809ddc6aa65a6",
+            "commit": "74c45a974039708973b3b092c9191c2a201af980",
+            "link_commit": "https://github.com/sinkaroid/sinkaroid/commit/74c45a974039708973b3b092c9191c2a201af980",
             "release": "v6.0.11-alpha",
             "stargazers_count": 6,
-            "last_commit_date": 1797695323
+            "last_commit_date": 1797782664
         },
         {
             "name": "matoi",
@@ -603,7 +603,7 @@
             "commit": "095f14810f3b9714ff69e73184df88fd5ca645c3",
             "link_commit": "https://github.com/sinkaroid/cabul/commit/095f14810f3b9714ff69e73184df88fd5ca645c3",
             "release": "0.0.22.dev",
-            "stargazers_count": 61,
+            "stargazers_count": 62,
             "last_commit_date": 1656633020
         },
         {
@@ -628,7 +628,7 @@
             "commit": "b9a8c5108a59225e0fa1f524a124b39cde047ac5",
             "link_commit": "https://github.com/sinkaroid/cabul/commit/b9a8c5108a59225e0fa1f524a124b39cde047ac5",
             "release": "0.0.22.dev",
-            "stargazers_count": 61,
+            "stargazers_count": 62,
             "last_commit_date": 1656632848
         },
         {
@@ -1241,5 +1241,5 @@
             "last_commit_date": 1546673354
         }
     ],
-    "sha_commit": "ebb2ef9378b661cca2967492487809ddc6aa65a6"
+    "sha_commit": "74c45a974039708973b3b092c9191c2a201af980"
 }
