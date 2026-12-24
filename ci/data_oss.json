@@ -1,53 +1,6 @@
 {
-    "last_sync": "2026-12-23, 17:47:46",
+    "last_sync": "2026-12-24, 17:37:02",
     "data": [
-        {
-            "name": "matoi",
-            "pictures": [
-                {
-                    "img": "/assets/oss/matoi_master.webp"
-                }
-            ],
-            "technologies": [
-                "Rust",
-                "Dockerfile",
-                "booru",
-                "imageboard"
-            ],
-            "category": "Rust",
-            "github": "https://github.com/sinkaroid/matoi",
-            "bahasa": "https://skillicons.dev/icons?i=rust",
-            "visit": "https://sinkaroid.github.io/matoi",
-            "description": "Unified REST + GraphQL gateway for booru imageboards",
-            "commit": "64ed40f01befd035b224ddffd72a7dbe8eaf4d67",
-            "link_commit": "https://github.com/sinkaroid/matoi/commit/64ed40f01befd035b224ddffd72a7dbe8eaf4d67",
-            "release": "v15.8.9-alpha",
-            "stargazers_count": 8,
-            "last_commit_date": 1798022245
-        },
-        {
-            "name": "sinkaroid",
-            "pictures": [
-                {
-                    "img": "/assets/oss/sinkaroid_master.webp"
-                }
-            ],
-            "technologies": [
-                "Vue",
-                "TypeScript",
-                "Dockerfile"
-            ],
-            "category": "Vue",
-            "github": "https://github.com/sinkaroid/sinkaroid",
-            "bahasa": "https://skillicons.dev/icons?i=vuejs",
-            "visit": "https://sinkaroid.org",
-            "description": "sinkaroid.org @vuejs",
-            "commit": "80f1bc2125abd68505d5706d6601189d570362e8",
-            "link_commit": "https://github.com/sinkaroid/sinkaroid/commit/80f1bc2125abd68505d5706d6601189d570362e8",
-            "release": "v6.0.11-alpha",
-            "stargazers_count": 6,
-            "last_commit_date": 1797962321
-        },
         {
             "name": "jandapress",
             "pictures": [
@@ -72,11 +25,11 @@
             "bahasa": "https://skillicons.dev/icons?i=rust",
             "visit": "https://sinkaroid.github.io/jandapress",
             "description": "Unified REST + GraphQL API for nhentai and other doujinshi",
-            "commit": "455fb3b5388fed4732f6ce26ffc62394229e3116",
-            "link_commit": "https://github.com/sinkaroid/jandapress/commit/455fb3b5388fed4732f6ce26ffc62394229e3116",
-            "release": "v10.7.5",
+            "commit": "240efccde12c7af79fcea1de50ca0727fff61b3e",
+            "link_commit": "https://github.com/sinkaroid/jandapress/commit/240efccde12c7af79fcea1de50ca0727fff61b3e",
+            "release": "v10.7.6",
             "stargazers_count": 77,
-            "last_commit_date": 1796686900
+            "last_commit_date": 1798121093
         },
         {
             "name": "lustpress",
@@ -102,11 +55,58 @@
             "bahasa": "https://skillicons.dev/icons?i=rust",
             "visit": "https://sinkaroid.github.io/lustpress",
             "description": "Unified REST + GraphQL API for PornHub and other R18 platform",
-            "commit": "a2f7b5df3ca3b700de8e7a60f8eb0b34d7363e44",
-            "link_commit": "https://github.com/sinkaroid/lustpress/commit/a2f7b5df3ca3b700de8e7a60f8eb0b34d7363e44",
-            "release": "v9.1.16",
-            "stargazers_count": 139,
-            "last_commit_date": 1796682529
+            "commit": "df79b7b1171e69613e826ed626602e8cc917db6d",
+            "link_commit": "https://github.com/sinkaroid/lustpress/commit/df79b7b1171e69613e826ed626602e8cc917db6d",
+            "release": "v9.1.18",
+            "stargazers_count": 140,
+            "last_commit_date": 1798118998
+        },
+        {
+            "name": "sinkaroid",
+            "pictures": [
+                {
+                    "img": "/assets/oss/sinkaroid_master.webp"
+                }
+            ],
+            "technologies": [
+                "Vue",
+                "TypeScript",
+                "Dockerfile"
+            ],
+            "category": "Vue",
+            "github": "https://github.com/sinkaroid/sinkaroid",
+            "bahasa": "https://skillicons.dev/icons?i=vuejs",
+            "visit": "https://sinkaroid.org",
+            "description": "sinkaroid.org @vuejs",
+            "commit": "f91c8bd10eee3b7f666f25532a5350ac7e877184",
+            "link_commit": "https://github.com/sinkaroid/sinkaroid/commit/f91c8bd10eee3b7f666f25532a5350ac7e877184",
+            "release": "v6.0.11-alpha",
+            "stargazers_count": 6,
+            "last_commit_date": 1798048298
+        },
+        {
+            "name": "matoi",
+            "pictures": [
+                {
+                    "img": "/assets/oss/matoi_master.webp"
+                }
+            ],
+            "technologies": [
+                "Rust",
+                "Dockerfile",
+                "booru",
+                "imageboard"
+            ],
+            "category": "Rust",
+            "github": "https://github.com/sinkaroid/matoi",
+            "bahasa": "https://skillicons.dev/icons?i=rust",
+            "visit": "https://sinkaroid.github.io/matoi",
+            "description": "Unified REST + GraphQL gateway for booru imageboards",
+            "commit": "64ed40f01befd035b224ddffd72a7dbe8eaf4d67",
+            "link_commit": "https://github.com/sinkaroid/matoi/commit/64ed40f01befd035b224ddffd72a7dbe8eaf4d67",
+            "release": "v15.8.9-alpha",
+            "stargazers_count": 8,
+            "last_commit_date": 1798022245
         },
         {
             "name": "shiftypad-extension",
@@ -1241,5 +1241,5 @@
             "last_commit_date": 1546673354
         }
     ],
-    "sha_commit": "80f1bc2125abd68505d5706d6601189d570362e8"
+    "sha_commit": "f91c8bd10eee3b7f666f25532a5350ac7e877184"
 }
