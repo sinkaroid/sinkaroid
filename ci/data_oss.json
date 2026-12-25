@@ -1,5 +1,5 @@
 {
-    "last_sync": "2026-12-24, 17:37:02",
+    "last_sync": "2026-12-25, 17:33:02",
     "data": [
         {
             "name": "jandapress",
@@ -13,6 +13,8 @@
                 "Dockerfile",
                 "3hentai",
                 "asmhentai",
+                "e-hentai",
+                "exhentai",
                 "hentai2read",
                 "hentaifox",
                 "hitomi",
@@ -25,11 +27,34 @@
             "bahasa": "https://skillicons.dev/icons?i=rust",
             "visit": "https://sinkaroid.github.io/jandapress",
             "description": "Unified REST + GraphQL API for nhentai and other doujinshi",
-            "commit": "240efccde12c7af79fcea1de50ca0727fff61b3e",
-            "link_commit": "https://github.com/sinkaroid/jandapress/commit/240efccde12c7af79fcea1de50ca0727fff61b3e",
-            "release": "v10.7.6",
+            "commit": "608080e3102ec0fb2d5d1f82fb39ec369188d16e",
+            "link_commit": "https://github.com/sinkaroid/jandapress/commit/608080e3102ec0fb2d5d1f82fb39ec369188d16e",
+            "release": "v10.7.7",
             "stargazers_count": 77,
-            "last_commit_date": 1798121093
+            "last_commit_date": 1798180083
+        },
+        {
+            "name": "sinkaroid",
+            "pictures": [
+                {
+                    "img": "/assets/oss/sinkaroid_master.webp"
+                }
+            ],
+            "technologies": [
+                "Vue",
+                "TypeScript",
+                "Dockerfile"
+            ],
+            "category": "Vue",
+            "github": "https://github.com/sinkaroid/sinkaroid",
+            "bahasa": "https://skillicons.dev/icons?i=vuejs",
+            "visit": "https://sinkaroid.org",
+            "description": "sinkaroid.org @vuejs",
+            "commit": "bd2e14de91f506746ad935d3638dbc48a3bfebdb",
+            "link_commit": "https://github.com/sinkaroid/sinkaroid/commit/bd2e14de91f506746ad935d3638dbc48a3bfebdb",
+            "release": "v6.0.11-alpha",
+            "stargazers_count": 6,
+            "last_commit_date": 1798134051
         },
         {
             "name": "lustpress",
@@ -60,29 +85,6 @@
             "release": "v9.1.18",
             "stargazers_count": 140,
             "last_commit_date": 1798118998
-        },
-        {
-            "name": "sinkaroid",
-            "pictures": [
-                {
-                    "img": "/assets/oss/sinkaroid_master.webp"
-                }
-            ],
-            "technologies": [
-                "Vue",
-                "TypeScript",
-                "Dockerfile"
-            ],
-            "category": "Vue",
-            "github": "https://github.com/sinkaroid/sinkaroid",
-            "bahasa": "https://skillicons.dev/icons?i=vuejs",
-            "visit": "https://sinkaroid.org",
-            "description": "sinkaroid.org @vuejs",
-            "commit": "f91c8bd10eee3b7f666f25532a5350ac7e877184",
-            "link_commit": "https://github.com/sinkaroid/sinkaroid/commit/f91c8bd10eee3b7f666f25532a5350ac7e877184",
-            "release": "v6.0.11-alpha",
-            "stargazers_count": 6,
-            "last_commit_date": 1798048298
         },
         {
             "name": "matoi",
@@ -1241,5 +1243,5 @@
             "last_commit_date": 1546673354
         }
     ],
-    "sha_commit": "f91c8bd10eee3b7f666f25532a5350ac7e877184"
+    "sha_commit": "bd2e14de91f506746ad935d3638dbc48a3bfebdb"
 }
