@@ -1,5 +1,5 @@
 {
-    "last_sync": "2026-12-25, 17:33:02",
+    "last_sync": "2026-12-26, 16:48:11",
     "data": [
         {
             "name": "jandapress",
@@ -27,11 +27,11 @@
             "bahasa": "https://skillicons.dev/icons?i=rust",
             "visit": "https://sinkaroid.github.io/jandapress",
             "description": "Unified REST + GraphQL API for nhentai and other doujinshi",
-            "commit": "608080e3102ec0fb2d5d1f82fb39ec369188d16e",
-            "link_commit": "https://github.com/sinkaroid/jandapress/commit/608080e3102ec0fb2d5d1f82fb39ec369188d16e",
-            "release": "v10.7.7",
+            "commit": "c201d009ac93eab8d4a886fb7ae4d8691bfe8ac5",
+            "link_commit": "https://github.com/sinkaroid/jandapress/commit/c201d009ac93eab8d4a886fb7ae4d8691bfe8ac5",
+            "release": "v10.7.8",
             "stargazers_count": 77,
-            "last_commit_date": 1798180083
+            "last_commit_date": 1798294944
         },
         {
             "name": "sinkaroid",
@@ -50,11 +50,11 @@
             "bahasa": "https://skillicons.dev/icons?i=vuejs",
             "visit": "https://sinkaroid.org",
             "description": "sinkaroid.org @vuejs",
-            "commit": "bd2e14de91f506746ad935d3638dbc48a3bfebdb",
-            "link_commit": "https://github.com/sinkaroid/sinkaroid/commit/bd2e14de91f506746ad935d3638dbc48a3bfebdb",
+            "commit": "65aa232a68dc19f05c2a7a8675dc8335f731b285",
+            "link_commit": "https://github.com/sinkaroid/sinkaroid/commit/65aa232a68dc19f05c2a7a8675dc8335f731b285",
             "release": "v6.0.11-alpha",
             "stargazers_count": 6,
-            "last_commit_date": 1798134051
+            "last_commit_date": 1798220218
         },
         {
             "name": "lustpress",
@@ -83,7 +83,7 @@
             "commit": "df79b7b1171e69613e826ed626602e8cc917db6d",
             "link_commit": "https://github.com/sinkaroid/lustpress/commit/df79b7b1171e69613e826ed626602e8cc917db6d",
             "release": "v9.1.18",
-            "stargazers_count": 140,
+            "stargazers_count": 139,
             "last_commit_date": 1798118998
         },
         {
@@ -1243,5 +1243,5 @@
             "last_commit_date": 1546673354
         }
     ],
-    "sha_commit": "bd2e14de91f506746ad935d3638dbc48a3bfebdb"
+    "sha_commit": "65aa232a68dc19f05c2a7a8675dc8335f731b285"
 }

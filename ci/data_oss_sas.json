@@ -1,5 +1,5 @@
 {
-    "last_sync": "2026-12-25, 17:35:47",
+    "last_sync": "2026-12-26, 16:51:40",
     "data": [
         {
             "name": "scathach-next",
@@ -21,10 +21,10 @@
             "bahasa": "https://skillicons.dev/icons?i=typescript",
             "visit": "https://next.scathach.id",
             "description": "scathach-next @discordeno, @tokio-rs",
-            "commit": "8c9181aeec81abbb640c51d190951c341dc933d0",
-            "link_commit": "https://github.com/ScathachGrip/scathach-next/commit/8c9181aeec81abbb640c51d190951c341dc933d0",
-            "release": "v7.0.78-alpha",
-            "last_commit_date": 1797800318
+            "commit": "748fd7292494049cc5e2ee82fc352c6e070b1bdf",
+            "link_commit": "https://github.com/ScathachGrip/scathach-next/commit/748fd7292494049cc5e2ee82fc352c6e070b1bdf",
+            "release": "v7.0.81-alpha",
+            "last_commit_date": 1798281511
         },
         {
             "name": "scathach-next-pro",
@@ -537,5 +537,5 @@
             "last_commit_date": 1563258162
         }
     ],
-    "sha_commit": "bd2e14de91f506746ad935d3638dbc48a3bfebdb"
+    "sha_commit": "65aa232a68dc19f05c2a7a8675dc8335f731b285"
 }
