@@ -1,6 +1,29 @@
 {
-    "last_sync": "2026-12-26, 16:48:11",
+    "last_sync": "2026-12-27, 17:18:31",
     "data": [
+        {
+            "name": "sinkaroid",
+            "pictures": [
+                {
+                    "img": "/assets/oss/sinkaroid_master.webp"
+                }
+            ],
+            "technologies": [
+                "Vue",
+                "TypeScript",
+                "Dockerfile"
+            ],
+            "category": "Vue",
+            "github": "https://github.com/sinkaroid/sinkaroid",
+            "bahasa": "https://skillicons.dev/icons?i=vuejs",
+            "visit": "https://sinkaroid.org",
+            "description": "sinkaroid.org @vuejs",
+            "commit": "578f6de1541df9746cdc8e9f8a14fab794a5643c",
+            "link_commit": "https://github.com/sinkaroid/sinkaroid/commit/578f6de1541df9746cdc8e9f8a14fab794a5643c",
+            "release": "v6.0.11-alpha",
+            "stargazers_count": 6,
+            "last_commit_date": 1798303971
+        },
         {
             "name": "jandapress",
             "pictures": [
@@ -32,29 +55,6 @@
             "release": "v10.7.8",
             "stargazers_count": 77,
             "last_commit_date": 1798294944
-        },
-        {
-            "name": "sinkaroid",
-            "pictures": [
-                {
-                    "img": "/assets/oss/sinkaroid_master.webp"
-                }
-            ],
-            "technologies": [
-                "Vue",
-                "TypeScript",
-                "Dockerfile"
-            ],
-            "category": "Vue",
-            "github": "https://github.com/sinkaroid/sinkaroid",
-            "bahasa": "https://skillicons.dev/icons?i=vuejs",
-            "visit": "https://sinkaroid.org",
-            "description": "sinkaroid.org @vuejs",
-            "commit": "65aa232a68dc19f05c2a7a8675dc8335f731b285",
-            "link_commit": "https://github.com/sinkaroid/sinkaroid/commit/65aa232a68dc19f05c2a7a8675dc8335f731b285",
-            "release": "v6.0.11-alpha",
-            "stargazers_count": 6,
-            "last_commit_date": 1798220218
         },
         {
             "name": "lustpress",
@@ -1243,5 +1243,5 @@
             "last_commit_date": 1546673354
         }
     ],
-    "sha_commit": "65aa232a68dc19f05c2a7a8675dc8335f731b285"
+    "sha_commit": "578f6de1541df9746cdc8e9f8a14fab794a5643c"
 }
