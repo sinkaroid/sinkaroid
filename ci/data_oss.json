@@ -1,5 +1,5 @@
 {
-    "last_sync": "2026-12-28, 21:25:22",
+    "last_sync": "2026-12-29, 18:40:46",
     "data": [
         {
             "name": "sinkaroid",
@@ -18,11 +18,11 @@
             "bahasa": "https://skillicons.dev/icons?i=vuejs",
             "visit": "https://sinkaroid.org",
             "description": "sinkaroid.org @vuejs",
-            "commit": "46cf35a7d75ec1915402ee95b486847a544a7835",
-            "link_commit": "https://github.com/sinkaroid/sinkaroid/commit/46cf35a7d75ec1915402ee95b486847a544a7835",
+            "commit": "755ba01484a0269fd372f7465f80fe3976b8734b",
+            "link_commit": "https://github.com/sinkaroid/sinkaroid/commit/755ba01484a0269fd372f7465f80fe3976b8734b",
             "release": "v6.0.11-alpha",
             "stargazers_count": 6,
-            "last_commit_date": 1798392131
+            "last_commit_date": 1798493378
         },
         {
             "name": "jandapress",
@@ -1243,5 +1243,5 @@
             "last_commit_date": 1546673354
         }
     ],
-    "sha_commit": "46cf35a7d75ec1915402ee95b486847a544a7835"
+    "sha_commit": "755ba01484a0269fd372f7465f80fe3976b8734b"
 }
